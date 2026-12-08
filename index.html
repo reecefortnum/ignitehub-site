@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IgniteHub — start your business, we'll make the content</title>
+<meta name="description" content="Answer 7 questions, get a 30-day plan to your first £, and a month of realistic content of you from 5 selfies. Join the IgniteHub waitlist.">
+<meta property="og:title" content="IgniteHub — start your business, we'll make the content">
+<meta property="og:description" content="A 30-day plan to your first £, plus the content to promote it. Free early access.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<!-- SETTINGS: paste your Formspree form ID below (e.g. "xyzabcde") -->
+<script>
+  window.IGNITEHUB_FORM_ID = "YOUR_FORMSPREE_ID";
+</script>
+<style>
+  :root { --bg:#F6F3EE; --ink:#15131A; --muted:#5A5563; --soft:#3D3946; --accent:#E8502E; --accent-dark:#C2361A; --blush:#FFE3DA; --sand:#D8D2C8; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:Inter, system-ui, sans-serif; font-size:17px; line-height:1.55; }
+  h1, h2, .display { font-family:'Bricolage Grotesque', sans-serif; letter-spacing:-0.02em; }
+  a { color:var(--ink); }
+  .wrap { max-width:1200px; margin:0 auto; padding:0 24px; }
+  header .wrap { display:flex; justify-content:space-between; align-items:center; gap:16px; padding-top:22px; padding-bottom:22px; }
+  .logo { font-family:'Bricolage Grotesque', sans-serif; font-weight:800; font-size:28px; text-decoration:none; }
+  .logo span { color:var(--accent); }
+  .pill-btn { background:var(--ink); color:var(--bg); text-decoration:none; font-weight:600; padding:12px 22px; border-radius:999px; }
+  .hero { display:flex; flex-wrap:wrap; gap:56px; align-items:center; padding-top:48px; padding-bottom:80px; }
+  .hero > div { flex:1 1 440px; min-width:0; }
+  .badge { display:inline-block; background:var(--blush); color:#8A2410; font-weight:600; font-size:14px; padding:6px 14px; border-radius:999px; }
+  h1 { font-weight:800; font-size:clamp(42px, 6vw, 76px); line-height:1.0; letter-spacing:-0.03em; margin:20px 0; }
+  .lead { font-size:20px; color:var(--soft); max-width:520px; margin:0 0 24px; }
+  form { display:flex; flex-direction:column; gap:12px; max-width:540px; }
+  label { font-weight:600; font-size:15px; }
+  input, select { height:52px; padding:0 16px; border:2px solid var(--ink); border-radius:14px; font:inherit; background:#fff; color:var(--ink); width:100%; }
+  input:focus, select:focus, button:focus-visible, a:focus-visible { outline:3px solid var(--ink); outline-offset:2px; }
+  .row { display:flex; flex-wrap:wrap; gap:10px; }
+  .row > * { flex:1 1 220px; min-width:0; }
+  fieldset { border:0; padding:0; margin:0; display:flex; flex-direction:column; gap:8px; }
+  legend { font-weight:600; font-size:15px; margin-bottom:6px; }
+  .choices { display:flex; flex-wrap:wrap; gap:8px; }
+  .choice { position:relative; }
+  .choice input { position:absolute; opacity:0; width:1px; height:1px; }
+  .choice span { display:inline-flex; align-items:center; min-height:44px; padding:0 16px; border:2px solid var(--ink); border-radius:999px; background:#fff; cursor:pointer; font-size:15px; }
+  .choice input:checked + span { background:var(--ink); color:var(--bg); }
+  .choice input:focus-visible + span { outline:3px solid var(--accent); outline-offset:2px; }
+  button { height:54px; border:0; border-radius:14px; background:var(--accent); color:#fff; font:inherit; font-weight:600; cursor:pointer; padding:0 26px; }
+  button:hover { background:var(--accent-dark); }
+  button[disabled] { opacity:.6; cursor:wait; }
+  .small { font-size:14px; color:var(--muted); }
+  .error { color:#B42318; font-size:15px; min-height:1em; }
+  .done { display:none; background:var(--ink); color:var(--bg); border-radius:18px; padding:24px; max-width:540px; }
+  .done h2 { margin:0 0 6px; font-size:26px; }
+  .done p { margin:0 0 14px; color:#D9D4DE; }
+  .done button { height:46px; background:var(--bg); color:var(--ink); }
+  .tiles { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:14px; }
+  .tile { aspect-ratio:4/5; border-radius:20px; padding:18px; display:flex; flex-direction:column; justify-content:space-between; overflow:hidden; background-size:cover; background-position:center; }
+  .tile small { font-weight:600; font-size:13px; opacity:.85; }
+  .tile strong { font-family:'Bricolage Grotesque', sans-serif; font-weight:600; font-size:22px; line-height:1.15; }
+  section.dark { background:var(--ink); color:var(--bg); }
+  section.blush { background:var(--blush); }
+  .sec { padding-top:80px; padding-bottom:80px; }
+  h2 { font-weight:800; font-size:44px; margin:0 0 32px; }
+  .steps { display:flex; flex-wrap:wrap; gap:24px; }
+  .steps > div { flex:1 1 280px; }
+  .steps .num { font-family:'Bricolage Grotesque', sans-serif; font-size:40px; font-weight:800; color:#FF8A6B; }
+  .steps h3 { margin:6px 0; font-size:22px; }
+  .steps p { margin:0; color:#D9D4DE; }
+  .packs { display:grid; grid-template-columns:repeat(auto-fill, minmax(240px, 1fr)); gap:16px; }
+  .card { background:#fff; border:2px solid var(--ink); border-radius:18px; padding:20px; }
+  .card .niche { font-size:13px; font-weight:600; color:#8A2410; }
+  .card .name { font-family:'Bricolage Grotesque', sans-serif; font-weight:600; font-size:22px; margin:4px 0; }
+  .card p { margin:0; color:var(--soft); font-size:15px; }
+  .honest { display:flex; flex-wrap:wrap; gap:40px; align-items:center; }
+  .honest h2 { flex:1 1 320px; font-size:56px; line-height:1; margin:0; }
+  .honest div { flex:1 1 440px; color:#2A1A16; font-size:19px; }
+  .plans { display:flex; flex-wrap:wrap; gap:16px; }
+  .plan { flex:1 1 280px; border:2px solid var(--ink); border-radius:20px; padding:28px; background:#fff; }
+  .plan.featured { background:var(--ink); color:var(--bg); }
+  .plan .price { font-family:'Bricolage Grotesque', sans-serif; font-weight:800; font-size:44px; line-height:1; margin:8px 0; }
+  .faq { max-width:820px; }
+  .faq h3 { margin:0 0 6px; font-size:19px; }
+  .faq div { border-top:2px solid var(--ink); padding:16px 0; }
+  .faq p { margin:0; color:var(--soft); }
+  .cta { display:inline-block; margin-top:16px; background:var(--accent); color:#fff; text-decoration:none; font-weight:600; padding:14px 26px; border-radius:14px; }
+  footer { border-top:1px solid var(--sand); }
+  footer .wrap { display:flex; flex-wrap:wrap; gap:12px; justify-content:space-between; padding-top:28px; padding-bottom:28px; color:var(--muted); font-size:14px; }
+  @media (max-width:600px) { h2 { font-size:34px; } .honest h2 { font-size:44px; } .sec { padding-top:56px; padding-bottom:56px; } }
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+  <a class="logo" href="#">ignite<span>hub</span></a>
+  <a class="pill-btn" href="#join">Get early access</a>
+</div></header>
+
+<main>
+<div class="wrap hero" id="join">
+  <div>
+    <span class="badge">🔥 Founding members: 200 spots</span>
+    <h1>Watched Hormozi. Now what?</h1>
+    <p class="lead">IgniteHub picks the business that suits you, gives you a 30-day plan to your first £, and makes a month of content of you from 5 selfies. No idea, no camera confidence, no problem.</p>
+
+    <form id="waitlist" novalidate>
+      <div>
+        <label for="email">Your email</label>
+        <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+      </div>
+      <div class="row">
+        <div>
+          <label for="handle">TikTok or Instagram <span class="small">(optional)</span></label>
+          <input id="handle" name="handle" type="text" placeholder="@yourname">
+        </div>
+        <div>
+          <label for="niche">What's stopping you starting?</label>
+          <select id="niche" name="stuck_on">
+            <option value="">Choose one</option>
+            <option>No idea what to sell</option><option>Can't make content</option>
+            <option>No time</option><option>Don't know how to get customers</option>
+            <option>Already started, want to grow</option><option>Other</option>
+          </select>
+        </div>
+      </div>
+      <fieldset>
+        <legend>Would you pay £99 for a founding year (normally £15/month)?</legend>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="would_pay" value="yes"><span>Yes, take my money</span></label>
+          <label class="choice"><input type="radio" name="would_pay" value="maybe"><span>Maybe, show me first</span></label>
+          <label class="choice"><input type="radio" name="would_pay" value="no"><span>Only if it's free</span></label>
+        </div>
+      </fieldset>
+      <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+      <input type="hidden" name="source" id="source">
+      <button type="submit" id="submit">Get free early access</button>
+      <div class="error" id="err" role="alert"></div>
+      <p class="small">Free to join. We'll only email you about IgniteHub. Unsubscribe any time.</p>
+    </form>
+
+    <div class="done" id="done" role="status">
+      <h2>You're in. 🔥</h2>
+      <p>We'll email you when your spot opens. Know someone who keeps saying they'll start a business?</p>
+      <button type="button" id="share">Share IgniteHub</button>
+    </div>
+  </div>
+
+  <div class="tiles" aria-label="What you get">
+    <div class="tile" style="background:#E8502E;color:#fff"><small>Step 1</small><strong>7 questions → your business route</strong></div>
+    <div class="tile" style="background:#15131A;color:#F6F3EE"><small>Step 2</small><strong>5 selfies → a month of posts of you</strong></div>
+    <div class="tile" style="background:#FFE3DA;color:#2A1A16"><small>Step 3</small><strong>One 30-min task a day</strong></div>
+    <div class="tile" style="background:#D8D2C8;color:#15131A"><small>Step 4</small><strong>Your offer, price &amp; first customers</strong></div>
+  </div>
+</div>
+
+<section class="dark"><div class="wrap sec">
+  <h2>How it works</h2>
+  <div class="steps">
+    <div><div class="num">1</div><h3>Take the Ignition Quiz</h3><p>Two minutes on your goals, time, budget and skills. We pick one business route that fits you, so you stop overthinking.</p></div>
+    <div><div class="num">2</div><h3>Get your content made</h3><p>Upload 5 selfies and get realistic photos of you, with captions, hashtags and the best time to post. Ready for TikTok and Instagram.</p></div>
+    <div><div class="num">3</div><h3>Follow the 30-day plan</h3><p>One 30-minute task a day: brand, content, offer, first customers. Keep your streak and track your first £.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap sec">
+  <h2>Your 30 days</h2>
+  <div class="packs">
+    <div class="card"><div class="niche">Week 1</div><div class="name">Foundation</div><p>Pick your lane, name your brand, claim your handles, write a bio that sells.</p></div>
+    <div class="card"><div class="niche">Week 2</div><div class="name">Content engine</div><p>A post a day, made for you. Hooks and captions written for your niche.</p></div>
+    <div class="card"><div class="niche">Week 3</div><div class="name">Your offer</div><p>What you sell, who it's for, the price, a payment link and a DM script.</p></div>
+    <div class="card"><div class="niche">Week 4</div><div class="name">First £</div><p>Reach 10 people a day, post your first sales post, collect testimonials.</p></div>
+  </div>
+</div></section>
+
+<section class="blush"><div class="wrap sec honest">
+  <h2>Built by someone starting too.</h2>
+  <div>
+    <p>I'm 18, I work nights, and I'm building IgniteHub on my phone with £0, because I watched all the business videos and still didn't know where to start. This is the tool I wished existed. Follow the build on TikTok.</p>
+    <p class="small" style="color:#5a3a30">No get-rich-quick promises: results depend on the work you put in. AI images carry content credentials so your reach stays safe. Only you can generate you. 18+ only.</p>
+  </div>
+</div></section>
+
+<section><div class="wrap sec">
+  <h2>Simple pricing</h2>
+  <div class="plans">
+    <div class="plan"><div>Free</div><div class="price">£0</div><div class="small">Start today</div><p>The Ignition Quiz, Week 1 of your plan and 10 content credits</p></div>
+    <div class="plan featured"><div>Creator</div><div class="price">£15/mo</div><div class="small" style="color:#D9D4DE">or £120 a year</div><p>The full 30-day roadmap, 150 content credits a month, captions and scripts</p></div>
+    <div class="plan"><div>Pro</div><div class="price">£35/mo</div><div class="small">or £290 a year</div><p>500 credits, the offer builder, every script pack and Month 2: Scale</p></div>
+  </div>
+  <p class="small" style="margin-top:20px">Founding members get Creator for £99 for the first year. Prices may change before launch.</p>
+</div></section>
+
+<section><div class="wrap faq" style="padding-bottom:96px">
+  <h2>Questions</h2>
+  <div><h3>I have no idea what business to start. Is this for me?</h3><p>That's exactly who it's for. The quiz picks a route that fits your time, budget and skills, then the plan tells you what to do each day.</p></div>
+  <div><h3>I hate being on camera.</h3><p>You don't have to film. Upload 5 selfies and IgniteHub makes photos of you for your posts. You can also choose faceless routes.</p></div>
+  <div><h3>Will I make money?</h3><p>We can't promise that, and anyone who does is lying. We give you the plan, the content and the scripts. The work is yours.</p></div>
+  <div><h3>What happens to my selfies?</h3><p>They're used only to create your images. Delete your face data any time with one tap.</p></div>
+  <div><h3>When does it launch?</h3><p>Founding members get access first, planned for spring 2027. Join the list and we'll email you.</p></div>
+  <a class="cta" href="#join">Claim a founding spot</a>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div>© 2026 IgniteHub. Made in Somerset.</div>
+  <div><a href="privacy.html">Privacy</a> · hello@[YOUR DOMAIN]</div>
+</div></footer>
+
+<script>
+(function () {
+  var form = document.getElementById('waitlist');
+  var err = document.getElementById('err');
+  var btn = document.getElementById('submit');
+  var done = document.getElementById('done');
+
+  // Record where the visitor came from (e.g. ?src=tiktok on your bio link)
+  var params = new URLSearchParams(location.search);
+  document.getElementById('source').value = params.get('src') || params.get('utm_source') || document.referrer || 'direct';
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    err.textContent = '';
+    var email = form.email.value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { err.textContent = 'Pop in a valid email so we can save your spot.'; form.email.focus(); return; }
+    if (!window.IGNITEHUB_FORM_ID || window.IGNITEHUB_FORM_ID === 'YOUR_FORMSPREE_ID') { err.textContent = 'Sign-ups open soon. (Site owner: add your Formspree form ID.)'; return; }
+    btn.disabled = true; btn.textContent = 'Saving your spot…';
+    fetch('https://formspree.io/f/' + window.IGNITEHUB_FORM_ID, {
+      method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' }
+    }).then(function (r) {
+      if (!r.ok) throw new Error('bad');
+      form.style.display = 'none'; done.style.display = 'block';
+    }).catch(function () {
+      err.textContent = "Something went wrong. Try again in a moment.";
+      btn.disabled = false; btn.textContent = 'Get early access';
+    });
+  });
+
+  document.getElementById('share').addEventListener('click', function () {
+    var data = { title: 'IgniteHub', text: 'Start your business with a 30-day plan and content made for you. Join the IgniteHub waitlist:', url: location.origin + location.pathname };
+    if (navigator.share) { navigator.share(data).catch(function () {}); }
+    else if (navigator.clipboard) { navigator.clipboard.writeText(data.url); this.textContent = 'Link copied'; }
+  });
+})();
+</script>
+</body>
+</html>
